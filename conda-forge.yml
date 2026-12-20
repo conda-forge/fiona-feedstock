@@ -1,5 +1,5 @@
 bot:
-  inspection: update-grayskull
+  inspection: update
 build_platform:
   linux_ppc64le: linux_64
 conda_build:
